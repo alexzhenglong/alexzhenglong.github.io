@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zhenglong Cai — research in 3D Gaussian Splatting, neural rendering, UAV photogrammetry, 3D reconstruction, and orthophoto mapping.">
+  <meta name="author" content="Zhenglong Cai">
+  <meta property="og:title" content="Zhenglong Cai | Academic Homepage">
+  <meta property="og:description" content="Research in 3D Gaussian Splatting, neural rendering, UAV photogrammetry, and orthophoto mapping.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexzhenglong.github.io/">
+  <title>Zhenglong Cai | Academic Homepage</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Homepage">Zhenglong Cai</a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <aside class="profile-card">
+          <img class="avatar" src="https://avatars.githubusercontent.com/u/143620775?v=4" alt="Profile image of Zhenglong Cai">
+          <h1>Zhenglong Cai</h1>
+          <p class="cn-name">蔡正龙</p>
+          <p class="role">Graduate Researcher</p>
+          <p class="affiliation">Shenzhen University<br>Guangdong Key Laboratory of Urban Informatics</p>
+          <div class="profile-links">
+            <a href="mailto:zhenglong.alex@gmail.com">Email</a>
+            <a href="https://github.com/alexzhenglong" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </aside>
+
+        <div class="hero-copy">
+          <p class="eyebrow">NEURAL RECONSTRUCTION · PHOTOGRAMMETRY · MAPPING</p>
+          <h2>Building accurate and efficient scene representations for aerial reconstruction and orthophoto mapping.</h2>
+          <p class="lead">
+            My research focuses on <strong>3D Gaussian Splatting</strong>, neural rendering,
+            UAV photogrammetry, sparse-view reconstruction, dynamic-scene modeling, and
+            true digital orthophoto generation.
+          </p>
+          <div class="topic-list" aria-label="Research interests">
+            <span>3D Gaussian Splatting</span>
+            <span>Neural Rendering</span>
+            <span>UAV Photogrammetry</span>
+            <span>3D Reconstruction</span>
+            <span>True Orthophoto</span>
+            <span>Dynamic Scenes</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#publications">View publications</a>
+            <a class="button secondary" href="#projects">Explore projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-column">
+        <div>
+          <p class="section-label">About</p>
+          <h2>Research profile</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I am a graduate researcher at Shenzhen University. I work on explicit and
+            feed-forward scene representations for large-scale aerial reconstruction,
+            with a particular emphasis on geometric accuracy, rendering efficiency,
+            sparse observations, and robustness to moving objects.
+          </p>
+          <p>
+            My recent work develops 3D Gaussian Splatting methods for true orthophoto
+            generation, structurally consistent sparse-view reconstruction, and clean
+            mapping of urban scenes containing dynamic traffic objects. I am also
+            interested in crowdsourced imagery and cultural-heritage reconstruction.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section section-tint">
+      <div class="container">
+        <p class="section-label">Selected publications</p>
+        <div class="section-heading-row">
+          <h2>Research papers</h2>
+          <span class="muted">Selected peer-reviewed work</span>
+        </div>
+
+        <article class="publication featured">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <p class="venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</p>
+            <h3>True Digital Orthophoto Generation From Unmanned Aerial Vehicle Imagery Using the Depth-Regulated 3D Gaussian Splatting</h3>
+            <p>
+              Ortho-3DGS introduces depth-regulated optimization and a dedicated
+              orthographic rendering pipeline for efficient, high-quality true digital
+              orthophoto generation from UAV imagery.
+            </p>
+            <div class="link-row">
+              <a href="https://doi.org/10.1109/JSTARS.2025.3552105" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://alexzhenglong.github.io/Ortho-3DGS/" target="_blank" rel="noreferrer">Project page</a>
+              <a href="https://github.com/alexzhenglong/Ortho-3DGS" target="_blank" rel="noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <p class="venue">Journal of Applied Remote Sensing, 19(4), 044506</p>
+            <h3>Orthophoto Generation From Sparse Views via Structurally Consistent Prior-Guided 3D Gaussian Splatting</h3>
+            <p>
+              SCGaussian combines matching priors and structurally consistent geometric
+              constraints to improve orthophoto generation under sparse UAV views.
+            </p>
+            <div class="link-row">
+              <a href="https://github.com/alexzhenglong/SC-OrthoGS" target="_blank" rel="noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="section-label">Open-source projects</p>
+        <h2>Selected systems</h2>
+        <div class="card-grid">
+          <article class="project-card">
+            <div class="project-index">01</div>
+            <h3>Ortho-3DGS</h3>
+            <p>Depth-regulated 3D Gaussian Splatting for true digital orthophoto generation from UAV imagery.</p>
+            <div class="link-row">
+              <a href="https://alexzhenglong.github.io/Ortho-3DGS/" target="_blank" rel="noreferrer">Project</a>
+              <a href="https://github.com/alexzhenglong/Ortho-3DGS" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-index">02</div>
+            <h3>SCGaussian</h3>
+            <p>Structurally consistent prior-guided Gaussian Splatting for sparse-view orthophoto generation.</p>
+            <div class="link-row">
+              <a href="https://github.com/alexzhenglong/SC-OrthoGS" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-index">03</div>
+            <h3>OrthoClean-GS</h3>
+            <p>Dynamic-aware Gaussian Splatting for clean UAV orthophotos with moving-object removal and artifact suppression.</p>
+            <div class="link-row">
+              <a href="https://alexzhenglong.github.io/OrthoClean-GS/" target="_blank" rel="noreferrer">Project</a>
+              <a href="https://github.com/alexzhenglong/OrthoClean-GS" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="awards" class="section section-tint">
+      <div class="container two-column">
+        <div>
+          <p class="section-label">Recognition</p>
+          <h2>Selected awards</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-year">2025</span>
+            <div>
+              <h3>National Scholarship for Graduate Students</h3>
+              <p>Recognition of academic performance and research achievement.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2025</span>
+            <div>
+              <h3>First Prize, Geographic Information Science and Technology Progress Award</h3>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-year">2024</span>
+            <div>
+              <h3>Special Prize, Surveying and Mapping Science and Technology Progress Award</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2>Research collaboration and academic exchange</h2>
+          <p>I welcome discussions related to neural reconstruction, UAV mapping, and Gaussian Splatting.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:zhenglong.alex@gmail.com">zhenglong.alex@gmail.com</a>
+          <a class="button secondary" href="https://github.com/alexzhenglong" target="_blank" rel="noreferrer">github.com/alexzhenglong</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 Zhenglong Cai</span>
+      <span>Built with GitHub Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
